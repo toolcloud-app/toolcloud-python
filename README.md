@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://pypi.org/project/toolcloud/"><img src="https://img.shields.io/pypi/v/toolcloud?color=2f7dc4" alt="PyPI version"></a>
   <a href="https://github.com/toolcloud-app/toolcloud-python/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-2f7dc4" alt="MIT license"></a>
+  <a href="https://pypi.org/project/toolcloud/"><img src="https://img.shields.io/pypi/pyversions/toolcloud?color=2f7dc4" alt="Python versions"></a>
 </p>
 
 ## Install
@@ -17,7 +18,7 @@
 pip install toolcloud
 ```
 
-Requires Python 3.9+.
+Requires Python 3.9+. The package also installs the `toolcloud` command-line tool (see [Command line](#command-line)).
 
 Create an API key under **Settings → API keys** on [tool-cloud.com](https://www.tool-cloud.com/settings/), then set it:
 
@@ -91,7 +92,9 @@ All errors extend `ToolCloudError`.
 | `TaskTimeout` | The job didn't finish in time |
 | `ServerError` | Something went wrong on our side |
 
-### Command line
+## Command line
+
+The `toolcloud` command is included. It uses the same `TOOLCLOUD_API_KEY`.
 
 ```bash
 toolcloud tools "png webp"
@@ -100,12 +103,17 @@ toolcloud run count_words --text "hello there"
 toolcloud account
 ```
 
+Run `toolcloud --help` to see every command.
+
 ## Links
 
+- [PyPI: toolcloud](https://pypi.org/project/toolcloud/)
 - [Documentation](https://www.tool-cloud.com/docs/)
+- JavaScript SDK: [npm: @toolcloud/sdk](https://www.npmjs.com/package/@toolcloud/sdk)
+- MCP server for AI assistants: [PyPI: toolcloud-mcp](https://pypi.org/project/toolcloud-mcp/)
+- [Hosted MCP server](https://mcp.tool-cloud.com): nothing to install
 - [Website](https://www.tool-cloud.com)
-- [MCP server for AI assistants](https://github.com/toolcloud-app/toolcloud-mcp)
-- [JavaScript SDK](https://github.com/toolcloud-app/toolcloud-js)
+- [Changelog](https://github.com/toolcloud-app/toolcloud-python/blob/main/CHANGELOG.md) · [Source on GitHub](https://github.com/toolcloud-app/toolcloud-python) · [Report an issue](https://github.com/toolcloud-app/toolcloud-python/issues)
 - Support: [support@tool-cloud.com](mailto:support@tool-cloud.com)
 
 ## License

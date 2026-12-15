@@ -4,17 +4,27 @@ build-backend = "hatchling.build"
 
 [project]
 name = "toolcloud"
-version = "0.1.2"
-description = "Official Python client for the Tool Cloud API: 160+ image, video, audio, vector and text tools."
+version = "0.1.3"
+description = "Official Python SDK and CLI for the Tool Cloud API: 160+ image, video, audio, vector and text tools."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Tool Cloud", email = "support@tool-cloud.com" }]
 requires-python = ">=3.9"
 dependencies = ["httpx>=0.25"]
-keywords = ["tool-cloud", "file conversion", "image", "video", "audio", "api", "sdk"]
+keywords = ["tool-cloud", "file conversion", "converter", "image", "video", "audio", "pdf", "api", "sdk", "cli"]
 classifiers = [
-    "Programming Language :: Python :: 3",
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
     "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia",
+    "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed",
 ]
 
@@ -26,6 +36,7 @@ Homepage = "https://www.tool-cloud.com"
 Documentation = "https://www.tool-cloud.com/docs/"
 Repository = "https://github.com/toolcloud-app/toolcloud-python"
 Issues = "https://github.com/toolcloud-app/toolcloud-python/issues"
+Changelog = "https://github.com/toolcloud-app/toolcloud-python/blob/main/CHANGELOG.md"
 
 [project.scripts]
 toolcloud = "toolcloud.cli:main"
