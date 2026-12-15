@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "toolcloud"
+version = "0.1.0"
+description = "Official Python client for the Tool Cloud API: 160+ image, video, audio, vector and text tools."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Tool Cloud", email = "support@tool-cloud.com" }]
+requires-python = ">=3.9"
+dependencies = ["httpx>=0.25"]
+keywords = ["tool-cloud", "file conversion", "image", "video", "audio", "api", "sdk"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "respx>=0.21", "pytest-asyncio>=0.23"]
+
+[project.urls]
+Homepage = "https://www.tool-cloud.com"
+Documentation = "https://www.tool-cloud.com/docs/"
+Repository = "https://github.com/toolcloud-app/toolcloud-python"
+Issues = "https://github.com/toolcloud-app/toolcloud-python/issues"
+
+[project.scripts]
+toolcloud = "toolcloud.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/toolcloud"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
