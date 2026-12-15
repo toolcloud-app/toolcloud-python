@@ -14,7 +14,11 @@ import httpx
 from .errors import AuthError, TaskTimeout, ToolCloudError, ToolError, ValidationError, error_from_response
 from .models import Account, ResultInfo, Task, Tool
 
-__version__ = '0.1.0'
+try:
+    from importlib.metadata import PackageNotFoundError, version as _pkg_version
+    __version__ = _pkg_version('toolcloud')
+except Exception:  # not installed (running from a source checkout)
+    __version__ = '0.0.0'
 DEFAULT_BASE_URL = 'https://www.tool-cloud.com'
 MAX_RETRY_WAIT = 30.0
 

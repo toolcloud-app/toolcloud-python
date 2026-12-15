@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "toolcloud"
-version = "0.1.1"
+version = "0.1.2"
 description = "Official Python client for the Tool Cloud API: 160+ image, video, audio, vector and text tools."
 readme = "README.md"
 license = "MIT"
